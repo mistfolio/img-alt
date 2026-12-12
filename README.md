@@ -1,5 +1,8 @@
 # img-alt
 
+[![PyPI](https://img.shields.io/pypi/v/img-alt.svg)](https://pypi.org/project/img-alt/)
+[![CI](https://github.com/mistfolio/img-alt/actions/workflows/ci.yml/badge.svg)](https://github.com/mistfolio/img-alt/actions/workflows/ci.yml)
+
 One command for image alt-texts: VLM-generated short title + alt text, either written
 in-place into markdown or into image XMP metadata + jsonl — picked automatically from
 the input type.
