@@ -18,6 +18,7 @@
   math images; process diagrams can emit Mermaid.
 - MIT `LICENSE`, complete `pyproject.toml` metadata, `CHANGELOG.md`, and a GitHub
   Actions workflow that tests Python 3.11-3.13 and builds the wheel.
+- PyPI trusted publishing from GitHub releases; no long-lived PyPI token in CI.
 
 ### Changed
 - Markdown files run concurrently with one shared `--concurrency` semaphore;

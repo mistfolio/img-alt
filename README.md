@@ -175,6 +175,18 @@ Behaviour notes:
 The 0.7.x line already had XMP/sidecar output, JSONL resume, `--xmp=never`, provenance
 hashes, `--max-files/--max-images`, `--mermaid-dir`, config files, and budget caps.
 
+## Releasing
+
+PyPI publishing uses GitHub Actions trusted publishing (OIDC); no API token is stored.
+
+1. Bump `version` in `pyproject.toml` and `PACKAGE_VERSION` in `img_alt/core.py`.
+2. Update `CHANGELOG.md`, commit, and push.
+3. Create a GitHub release with tag `vX.Y.Z`.
+
+The `publish.yml` workflow builds the sdist/wheel, runs `twine check`, and uploads to
+PyPI through the `pypi` environment. The PyPI trusted publisher is scoped to
+`mistfolio/img-alt`, workflow `publish.yml`, environment `pypi`.
+
 ## Local models (no cloud)
 
 Any OpenAI-compatible `/chat/completions` endpoint works, including Ollama and LM Studio.
