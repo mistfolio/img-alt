@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "img-alt"
+version = "0.8.0"
+description = "Batch alt-text for Markdown and image archives: XMP/sidecar output, resumable JSONL, OpenAI-compatible."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Jinyang Zhu"}]
+keywords = [
+    "alt-text",
+    "accessibility",
+    "a11y",
+    "markdown",
+    "xmp",
+    "image-metadata",
+    "vision-language-model",
+    "batch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: Text Processing :: Markup",
+]
+dependencies = ["httpx>=0.27", "pillow>=10"]
+
+[project.scripts]
+img-alt = "img_alt.cli:main"
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/mistfolio/img-alt"
+Repository = "https://github.com/mistfolio/img-alt"
+Issues = "https://github.com/mistfolio/img-alt/issues"
+
+[tool.setuptools]
+packages = ["img_alt"]
